@@ -1,0 +1,488 @@
+
+body{
+    background-color: #8EACCD;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    z-index: 1900px;
+}
+
+.navbar {
+    display: flex;
+    height: 50px;
+    border-bottom: 2px solid;
+    width: 100%;
+    position: sticky;
+    justify-content: space-between;
+    gap: 10px;
+    background-color: #295F98;
+    top: 0;
+    align-items: center;
+   
+}
+
+.brand h1 {
+    font-size: 24px;
+    color: #fff;
+    font-family: 'poppins',sans-serif;
+    position: relative;
+    left: 90px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    font-family: 'poppins',sans-serif;
+}
+.nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: regular;
+    transition: color 0.3s;
+    justify-content: space-around;
+    font-size: 25px;
+    position: relative;
+    right: 90px;
+}
+.nav-links li a:hover {
+    color: #007bff;
+     transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(1.1);
+    transition: transform 0.8s cubic-bezier(0.25, 1 ,0.5, 1);
+}
+.logo img{
+  width: 42px;
+  padding: 13px;
+  position: relative;
+  right: 90px;
+}
+.kanan {
+    display: flex;
+}
+.abt{
+    font-family: 'inria sans',sans-serif;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #03346E;
+    margin: 5px;
+}
+.abt img{
+    position: relative;
+    left: 500px;
+}
+.abt .Teks h2{
+    font-weight: lighter;
+    color: #fff;
+    font-size: 50px;
+}
+.abt .Teks h1{
+    font-weight: bold;
+    color: #fff;
+    font-size: 45px;
+}
+.abt .Teks h3{
+    font-weight: lighter;
+    color: #fff;
+    font-size: 40px;
+}
+#about img{
+    width: 650px;
+}
+.teks p{
+    position: relative;
+    left: 85px;
+}
+.abt a {
+     text-decoration: none;
+    color: white;
+    font-family: '', sans-serif;
+    background-color: #03346E;
+    border: 3px solid #D1E9F6;
+    border-radius: 10px;
+    padding: 7px;
+    font-size: large;
+    font-size: 25px;
+}
+#about {
+    background-color: #03346E;
+    display: flex;
+    margin: 5px;
+    display: flex;
+    text-align: center;
+    padding: 75px;
+}
+#about h1 {
+    font-family: 'Inria Sans', sans-serif;
+    font-weight: normal;
+    color: white;    
+    font-size: 50px;
+    font-weight: bold;
+}
+#about p {
+    font-family: 'Inria Sans', sans-serif;
+    font-size: 35px;
+    color: #fff;
+    text-align: left;
+}
+#skill {
+    text-align: center;
+    padding-top: 20px;
+    margin: 5px;
+    padding-bottom: 45px;
+    background-color: #03346E;
+    color: #fff;
+}
+.baris {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.baris img {
+    width: 100px;
+    display: flex;
+    gap: 30px;
+    margin-left: 25px;
+
+}
+.html, .css, .java, .javascript, .adobe, .figma {
+    border: 5px solid #fff;
+    width: fit-content;
+    padding: 10px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 20px;
+    color: #fff;
+
+}
+.baris:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(1.1);
+    transition: transform 0.8s cubic-bezier(0.25, 1 ,0.5, 1);
+}
+.java:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(1.1);
+    transition: transform 0.8s cubic-bezier(0.25, 1 ,0.5, 1);
+}
+.html:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(1.1);
+    transition: transform 0.8s cubic-bezier(0.25, 1 ,0.5, 1);
+}
+.css:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(1.1);
+    transition: transform 0.8s cubic-bezier(0.25, 1 ,0.5, 1);
+}
+.javascript:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(1.1);
+    transition: transform 0.8s cubic-bezier(0.25, 1 ,0.5, 1);
+}
+.adobe:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(1.1);
+    transition: transform 0.8s cubic-bezier(0.25, 1 ,0.5, 1);
+}
+.figma:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(1.1);
+    transition: transform 0.8s cubic-bezier(0.25, 1 ,0.5, 1);
+}
+#skill h1{
+    font-family: 'poppins',sans-serif;
+    font-weight: bold;
+
+}
+.baris p {
+    font-family: 'inria sans', sans-serif;
+}
+.adobe h1 {
+    font-size: medium;
+}
+
+.myproject {
+    margin-left: 1150px;
+    font-family: 'Poppins',sans-serif;
+    color: white;
+    font-weight: bold;
+    font-size: 50px;
+}
+.project1 {
+    background-color: #03346E;
+    display: flex;
+    margin: 50px;
+    display: flex;
+    padding: 75px;
+    align-items: center;
+    padding: 100px;
+    gap: 650px;
+    border-radius: 15px;
+}
+.image-card1 {
+    width: 250px;
+  height: auto;
+  border-radius: 4px;
+}
+.image-card1:hover{
+    transform: matrix3d(5);
+    transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.project1 img{
+    width: 850px;
+    border: 3px solid #000;
+}
+.project1 img:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(1.08);
+    transition: transform 0.5s ease-in-out;
+}
+.project1 .teks p{
+    font-family: 'inria sans',sans-serif;
+    font-size: 45px;
+    text-align: justify;
+    color: #fff;
+    font-weight: lighter;
+}
+.project1 .teks h2{
+    font-family: 'inria sans',sans-serif;
+    font-size: 55px;
+    text-align: center;
+    color: #fff;
+    font-weight: bold;
+}
+.teks a {
+    font-family: 'poppins',sans-serif;
+    color: #fff;
+    background-color: #6695C7;
+    border: 4px solid #8EACCD;
+    font-size: 30px;
+    justify-content: right;
+    border-radius: 10px;
+}
+.project2 {
+    background-color: #03346E;
+    display: flex;
+    margin: 50px;
+    display: flex;
+    padding: 75px;
+    align-items: center;
+    padding: 100px;
+    gap: 650px;
+    border-radius: 15px;
+}
+.image-card2 {
+    width: 250px;
+  height: auto;
+  border-radius: 4px;
+}
+.project2 img{
+    width: 850px;
+}
+.project2 img:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(1.08);
+    transition: transform 0.5s ease-in-out;
+}
+.project2 .teks p{
+    font-family: 'inria sans',sans-serif;
+    font-size: 45px;
+    text-align: justify;
+    color: #fff;
+    font-weight: lighter;
+}
+.project2 .teks h2{
+    font-family: 'inria sans',sans-serif;
+    font-size: 55px;
+    text-align: center;
+    color: #fff;
+    font-weight: bold;
+}
+.project3 {
+    background-color: #03346E;
+    display: flex;
+    margin: 50px;
+    display: flex;
+    padding: 75px;
+    align-items: center;
+    padding: 100px;
+    gap: 650px;
+    border-radius: 15px;
+}
+.image-card3 {
+    width: 250px;
+  height: auto;
+  border-radius: 4px;
+}
+.project3 img{
+    width: 850px;
+}
+.project3 img:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(1.08);
+    transition: transform 0.5s ease-in-out;
+}
+.project3 .teks p{
+    font-family: 'inria sans',sans-serif;
+    font-size: 45px;
+    text-align: justify;
+    color: #fff;
+    font-weight: lighter;
+}
+.project3 .teks h2{
+    font-family: 'inria sans',sans-serif;
+    font-size: 55px;
+    text-align: center;
+    color: #fff;
+    font-weight: bold;
+}
+.teks a {
+    font-family: 'poppins',sans-serif;
+    color: #fff;
+    background-color: #6695C7;
+    border: 8px solid #8EACCD;
+    font-size: 30px;
+    justify-content: right;
+    position: relative;
+    left: 1200px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.message {
+    background-color: #03346E;
+    border: 3px solid #295F98;
+    flex-grow: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 20px;
+    margin: 350px;
+    border-radius: 10px;
+    position: relative;
+    bottom: 250px;
+}
+.message button{
+    background-color: #295F98;
+    color: #fff;
+    padding: 20px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 5px;
+    font-family: 'poppins',sans-serif;
+    font-size: 35px;
+    margin-top: 10px;
+}
+.message button:hover{
+    background-color: #007bff;
+}
+#kontak h1{
+    margin: 0;
+    font-family: 'poppins',sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    color: #fff;
+    text-align: center;
+    
+}
+#kontak p{
+    margin: 0;
+    font-family: 'poppins',sans-serif;
+}
+.message input{
+    color: black;
+    padding: 15px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 5px;
+    font-family: 'poppins',sans-serif;
+    font-size: 25px;
+   
+
+} 
+#pesan{
+       color: black;
+    padding: 15px 0;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-family: 'poppins',sans-serif;
+    font-size: 25px;
+    margin-top: 70px;
+}
+.Logo-sosmed{
+    background-color: #03346E;
+    bottom: 100px;
+    padding-bottom: 50px;
+    
+}
+.Logo-sosmed .github{
+    position: relative;
+    left: 45%;
+    top: 50px;
+    width: 69px;
+}
+.Logo-sosmed .wa{
+    position: relative;
+    left: 41%;
+    top: 50px;
+    width: 69px;
+}
+.Logo-sosmed .ig{
+    position: relative;
+    left: 49%;
+    top: 50px;
+}
+.Logo-sosmed h1{
+    font-family: 'inria sans',sans-serif;
+    color: #fff;
+    text-align: center;
+    font-size: 35px;
+    position: relative;
+    top: 55px;
+}
+.Logo-sosmed h3{
+    font-family: 'poppins',sans-serif;
+    color: #fff;
+    text-align: center;
+    font-weight: normal;
+    font-size: 25px;
+    position: relative;
+    top: 45px;
+}
+.Logo-sosmed .wa:hover{
+     transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(1.17);
+    transition: transform 0.2s ease-in-out;
+}
+.Logo-sosmed .ig:hover{
+     transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(1.17);
+    transition: transform 0.2s ease-in-out;
+}
+.Logo-sosmed .github:hover{
+     transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(1.17);
+    transition: transform 0.2s ease-in-out;
+}
